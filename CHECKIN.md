@@ -2,10 +2,10 @@
 
 > PAPER TRADING ONLY. No Coinbase account connected. No real orders.
 
-Last market check: **29 Nov 2026 01:02 AM AEST**. If this time is not recent, the runner may be paused or failing — **do not present stale data as live**.
+Last market check: **29 Nov 2026 02:03 AM AEST**. If this time is not recent, the runner may be paused or failing — **do not present stale data as live**.
 
 **Status:** ACTIVE (from 13 Nov 2026 08:59 AM AEST to 13 Dec 2026 08:59 AM AEST)  
-**Last decision:** HOLD CASH: cooldown after last simulated trade
+**Last decision:** HOLD CASH: no qualifying signal with acceptable bid–ask spread
 
 | What to report | Current simulation |
 |---|---:|
@@ -24,12 +24,12 @@ Last market check: **29 Nov 2026 01:02 AM AEST**. If this time is not recent, th
 | Closed-trade win rate | 0.0% |
 | Net mean per completed trade | A$-5.17 |
 | Fees + bid–ask effects + extra slippage estimate | A$20.43 |
-| BTC passive reference liquidation | A$838.43 |
+| BTC passive reference liquidation | A$840.30 |
 | Desired monthly net profit (not guaranteed) | A$50 to A$100 |
 
 ## Regional market-clock context
 
-**Current stock-hours proxy:** Outside stock-hour windows. Tokyo Sun 00:02 JST, London Sat 15:02 GMT, New York Sat 10:02 EST.  
+**Current stock-hours proxy:** Outside stock-hour windows. Tokyo Sun 01:03 JST, London Sat 16:03 GMT, New York Sat 11:03 EST.  
 **Weekend by UTC:** Yes. Stock markets have holidays and closures; the agent does not check those calendars. **Crypto is open 24/7**. This context does not trigger a purchase or promise better results.
 
 | Entry window | Completed trades | Net profit/loss |
@@ -40,13 +40,13 @@ Last market check: **29 Nov 2026 01:02 AM AEST**. If this time is not recent, th
 
 ## Latest recorded trade signals
 
-Signals were last recorded: **29 Nov 2026 01:02 AM AEST**.
+Signals were last recorded: **29 Nov 2026 02:03 AM AEST**.
 
 | Permitted coin | Entry status | Signal score | RSI(14) | 24-hour momentum | Same-hour relative volume |
 |---|---|---:|---:|---:|---:|
-| BTC-USD | No signal | -100.00 | 35.4 | +0.22% | 0.10× |
-| LTC-USD | No signal | -100.00 | 30.7 | +1.61% | 0.48× |
-| ADA-USD | No signal | -100.00 | 35.9 | -0.42% | 0.14× |
+| BTC-USD | No signal | -100.00 | 32.0 | -1.01% | 0.10× |
+| LTC-USD | No signal | -100.00 | 33.1 | +0.87% | 0.40× |
+| ADA-USD | No signal | -100.00 | 30.2 | -2.27% | 0.16× |
 
 ## Most recent transactions
 
