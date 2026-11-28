@@ -281,3 +281,4 @@ timestamp_utc,candle,net_equity_aud,cash_aud,held_product,decision
 2026-11-28T15:02:37Z,1795874400,958.6310434115919,958.6310434115919,,HOLD CASH: cooldown after last simulated trade
 2026-11-28T16:03:23Z,1795878000,958.6310434115919,958.6310434115919,,HOLD CASH: no qualifying signal with acceptable bid–ask spread
 2026-11-28T17:05:15Z,1795881600,958.6310434115919,958.6310434115919,,HOLD CASH: no qualifying signal with acceptable bid–ask spread
+2026-11-28T17:58:57Z,1795881600,958.6310434115919,958.6310434115919,,"HOLD CASH: no new aligned, closed hourly candle; no entry"
