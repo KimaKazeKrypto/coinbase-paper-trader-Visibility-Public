@@ -299,3 +299,4 @@ timestamp_utc,candle,net_equity_aud,cash_aud,held_product,decision
 2026-11-29T13:21:33Z,1795953600,958.6310434115919,958.6310434115919,,HOLD CASH: no qualifying signal with acceptable bid–ask spread
 2026-11-29T15:01:31Z,1795960800,958.6310434115919,958.6310434115919,,HOLD CASH: no qualifying signal with acceptable bid–ask spread
 2026-11-29T16:01:32Z,1795964400,958.6310434115919,958.6310434115919,,HOLD CASH: no qualifying signal with acceptable bid–ask spread
+2026-11-29T17:05:38Z,1795968000,956.1034869703209,781.106776113149,LTC-USD,BUY LTC: strongest qualifying signal (score 0.90)
