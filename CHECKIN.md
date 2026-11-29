@@ -2,16 +2,16 @@
 
 > PAPER TRADING ONLY. No Coinbase account connected. No real orders.
 
-Last market check: **30 Nov 2026 03:05 AM AEST**. If this time is not recent, the runner may be paused or failing — **do not present stale data as live**.
+Last market check: **30 Nov 2026 04:00 AM AEST**. If this time is not recent, the runner may be paused or failing — **do not present stale data as live**.
 
 **Status:** ACTIVE (from 13 Nov 2026 08:59 AM AEST to 13 Dec 2026 08:59 AM AEST)  
-**Last decision:** BUY LTC: strongest qualifying signal (score 0.90)
+**Last decision:** HOLD LTC: risk checks passed; awaiting a new closed candle for trend signals
 
 | What to report | Current simulation |
 |---|---:|
 | Starting balance | A$1,000.00 |
-| Current estimated liquidation value | **A$956.10** |
-| Net profit or loss, including estimated exit costs | **A$-43.90 (-4.39%)** |
+| Current estimated liquidation value | **A$956.07** |
+| Net profit or loss, including estimated exit costs | **A$-43.93 (-4.39%)** |
 | Simulated cash available | A$781.11 |
 | Current holding | 2.66415363 LTC |
 | Realised profit or loss on completed trades | A$-41.37 |
@@ -24,12 +24,12 @@ Last market check: **30 Nov 2026 03:05 AM AEST**. If this time is not recent, th
 | Closed-trade win rate | 0.0% |
 | Net mean per completed trade | A$-5.17 |
 | Fees + bid–ask effects + extra slippage estimate | A$21.67 |
-| BTC passive reference liquidation | A$848.60 |
+| BTC passive reference liquidation | A$848.28 |
 | Desired monthly net profit (not guaranteed) | A$50 to A$100 |
 
 ## Regional market-clock context
 
-**Current stock-hours proxy:** Outside stock-hour windows. Tokyo Mon 02:05 JST, London Sun 17:05 GMT, New York Sun 12:05 EST.  
+**Current stock-hours proxy:** Outside stock-hour windows. Tokyo Mon 03:00 JST, London Sun 18:00 GMT, New York Sun 13:00 EST.  
 **Weekend by UTC:** Yes. Stock markets have holidays and closures; the agent does not check those calendars. **Crypto is open 24/7**. This context does not trigger a purchase or promise better results.
 
 | Entry window | Completed trades | Net profit/loss |
