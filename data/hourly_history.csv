@@ -308,3 +308,4 @@ timestamp_utc,candle,net_equity_aud,cash_aud,held_product,decision
 2026-11-29T23:03:05Z,1795989600,952.5687208264171,952.5687208264171,,SELL LTC: Trend reversal; compare all three next hour
 2026-11-30T00:01:42Z,1795993200,952.5687208264171,952.5687208264171,,HOLD CASH: cooldown after last simulated trade
 2026-11-30T01:42:03Z,1795996800,952.5687208264171,952.5687208264171,,HOLD CASH: cooldown after last simulated trade
+2026-11-30T03:21:46Z,1796004000,950.1162512277257,776.1671058585621,BTC-USD,BUY BTC: strongest qualifying signal (score 1.60)

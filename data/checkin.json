@@ -9,22 +9,27 @@
     "ADA-USD"
   ],
   "currency": "AUD",
-  "last_checked_utc": "2026-11-30T01:42:03Z",
+  "last_checked_utc": "2026-11-30T03:21:46Z",
   "started_at_utc": "2026-11-12T22:59:46Z",
   "ends_at_utc": "2026-12-12T22:59:46Z",
   "status": "ACTIVE",
   "starting_balance_aud": 1000.0,
-  "net_liquidation_equity_aud": 952.57,
-  "net_profit_loss_aud": -47.43,
-  "net_return_pct": -4.743,
+  "net_liquidation_equity_aud": 950.12,
+  "net_profit_loss_aud": -49.88,
+  "net_return_pct": -4.988,
   "target_profit_aud": {
     "low": 50,
     "high": 100,
     "note": "Goal only, not guaranteed"
   },
-  "cash_aud": 952.57,
-  "open_position": null,
-  "fees_paid_estimate_aud": 19.29,
+  "cash_aud": 776.17,
+  "open_position": {
+    "pair": "BTC-USD",
+    "coin_quantity": 0.0019333464,
+    "entry_cost_aud": 176.4,
+    "unrealised_after_exit_costs_aud": -2.45
+  },
+  "fees_paid_estimate_aud": 20.34,
   "slippage_each_side_pct": 0.1,
   "fee_rate_each_side_pct": 0.6,
   "max_new_trade_risk_fraction_estimate": 0.01,
@@ -38,12 +43,12 @@
   "winning_closed_trades": 0,
   "realised_profit_loss_aud": -47.43,
   "peak_equity_aud": 1000.0,
-  "drawdown_from_peak_pct": 4.74,
-  "last_decision": "HOLD CASH: cooldown after last simulated trade",
+  "drawdown_from_peak_pct": 4.99,
+  "last_decision": "BUY BTC: strongest qualifying signal (score 1.60)",
   "market_session_context": {
-    "label": "Tokyo hours",
+    "label": "Outside stock-hour windows",
     "stock_hour_windows": {
-      "tokyo": true,
+      "tokyo": false,
       "london": false,
       "new_york": false
     },
@@ -53,11 +58,11 @@
       "new_york": false
     },
     "weekend_utc": false,
-    "utc_hour": 1,
+    "utc_hour": 3,
     "local_clocks": {
-      "tokyo": "Mon 10:42 JST",
-      "london": "Mon 01:42 GMT",
-      "new_york": "Sun 20:42 EST"
+      "tokyo": "Mon 12:21 JST",
+      "london": "Mon 03:21 GMT",
+      "new_york": "Sun 22:21 EST"
     },
     "qualification": "Clock windows only: public holidays and exchange closures not verified; crypto trades 24/7."
   },
@@ -87,50 +92,50 @@
     "net_expectancy_per_trade_aud": -5.27,
     "profit_factor": 0.0,
     "profit_factor_note": null,
-    "max_observed_drawdown_pct": 4.74,
-    "estimated_fee_total_aud": 19.29,
-    "estimated_spread_and_slippage_total_aud": 3.65,
-    "current_exposure_pct": 0.0,
+    "max_observed_drawdown_pct": 4.99,
+    "estimated_fee_total_aud": 20.34,
+    "estimated_spread_and_slippage_total_aud": 3.83,
+    "current_exposure_pct": 18.31,
     "estimated_round_trip_cost_pct_before_spread": 1.4,
     "risk_budget_per_new_trade_pct": 1.0,
-    "btc_hold_baseline_liquidation_aud": 845.96,
-    "btc_hold_baseline_net_pnl_aud": -154.04,
+    "btc_hold_baseline_liquidation_aud": 854.35,
+    "btc_hold_baseline_net_pnl_aud": -145.65,
     "sample_warning": "A small 30-day paper sample cannot establish persistent profitability, Sharpe or market-timing skill."
   },
-  "signals_checked_at_utc": "2026-11-30T01:42:03Z",
+  "signals_checked_at_utc": "2026-11-30T03:21:46Z",
   "signals": {
     "BTC-USD": {
-      "rsi14": 68.51156508451203,
-      "change_24h": 0.015855158853197437,
-      "relative_volume": 1.4557756573728384,
-      "relative_volume_24h": 1.5494113981156197,
+      "rsi14": 65.90631436034997,
+      "change_24h": 0.017763260421227445,
+      "relative_volume": 0.7405064571335079,
+      "relative_volume_24h": 1.047993230879395,
       "same_hour_volume_samples": 8,
-      "hourly_volatility": 0.005893709204040806,
-      "last_hour_return": 0.0030394335555599117,
+      "hourly_volatility": 0.006186522957873241,
+      "last_hour_return": 0.008252020023124196,
       "entry_shock_filter_triggered": false,
-      "eligible": false,
-      "score": -100
+      "eligible": true,
+      "score": 1.601637407709275
     },
     "LTC-USD": {
-      "rsi14": 59.93227990970659,
-      "change_24h": -0.005265437304825538,
-      "relative_volume": 1.107115489150891,
-      "relative_volume_24h": 1.084391811237378,
+      "rsi14": 54.85858302996354,
+      "change_24h": -0.003706076134699976,
+      "relative_volume": 1.146127125567157,
+      "relative_volume_24h": 1.1555383769103635,
       "same_hour_volume_samples": 8,
-      "hourly_volatility": 0.006648027220364039,
-      "last_hour_return": 0.0006420251306979985,
+      "hourly_volatility": 0.006670519919387857,
+      "last_hour_return": 0.0030402137362384174,
       "entry_shock_filter_triggered": false,
       "eligible": false,
       "score": -100
     },
     "ADA-USD": {
-      "rsi14": 63.2743362831859,
-      "change_24h": -0.00483258543320686,
-      "relative_volume": 1.1899275631563824,
-      "relative_volume_24h": 0.8324385736168877,
+      "rsi14": 61.64817749603806,
+      "change_24h": 0.00402163361531005,
+      "relative_volume": 0.6228340804341548,
+      "relative_volume_24h": 0.8657793011693454,
       "same_hour_volume_samples": 8,
-      "hourly_volatility": 0.007638921645270343,
-      "last_hour_return": -0.0006932409012131435,
+      "hourly_volatility": 0.007329774273097141,
+      "last_hour_return": 0.008637503482864517,
       "entry_shock_filter_triggered": false,
       "eligible": false,
       "score": -100
@@ -138,33 +143,48 @@
   },
   "latest_prices": {
     "BTC-USD": {
-      "usd": 59827.47,
-      "aud_proxy": 89716.5329534378,
-      "bid_aud": 89716.5329534378,
-      "ask_aud": 89716.54794931394,
-      "spread_fraction": 1.6714728478909174e-07,
-      "ticker_time_utc": "2026-11-30T01:42:02Z"
+      "usd": 60421.14,
+      "aud_proxy": 90606.79313188873,
+      "bid_aud": 90606.79313188873,
+      "ask_aud": 90606.80812776486,
+      "spread_fraction": 1.655049734995467e-07,
+      "ticker_time_utc": "2026-11-30T03:21:45Z"
     },
     "LTC-USD": {
-      "usd": 43.373,
-      "aud_proxy": 65.04161355627201,
-      "bid_aud": 65.0146209792307,
-      "ask_aud": 65.0386143810452,
-      "spread_fraction": 0.00036897816110521283,
-      "ticker_time_utc": "2026-11-30T01:42:00Z"
+      "usd": 43.749,
+      "aud_proxy": 65.6054584989128,
+      "bid_aud": 65.57846592187148,
+      "ask_aud": 65.59946014845916,
+      "spread_fraction": 0.00032008779550952933,
+      "ticker_time_utc": "2026-11-30T03:21:41Z"
     },
     "ADA-USD": {
-      "usd": 0.14335,
-      "aud_proxy": 0.214965884381795,
-      "bid_aud": 0.2149208967533928,
-      "ask_aud": 0.214965884381795,
-      "spread_fraction": 0.00020929989186173822,
-      "ticker_time_utc": "2026-11-30T01:42:02Z"
+      "usd": 0.14555,
+      "aud_proxy": 0.2182649771312889,
+      "bid_aud": 0.2184149358926295,
+      "ask_aud": 0.21845992352103172,
+      "spread_fraction": 0.0002059520131809443,
+      "ticker_time_utc": "2026-11-30T03:21:27Z"
     }
   },
   "aud_usd_reference": 0.66685,
   "fx_rate_date": "2026-11-27",
   "recent_trades": [
+    {
+      "timestamp_utc": "2026-11-30T03:21:46Z",
+      "product": "BTC-USD",
+      "side": "BUY",
+      "coin_quantity": 0.0019333463691840907,
+      "reference_price_aud": 90606.79313188873,
+      "simulated_fill_aud": 90697.41493589261,
+      "estimated_fee_aud": 1.0520971071641454,
+      "closed_profit_aud": null,
+      "cash_after_aud": 776.1671058585621,
+      "net_equity_after_aud": 950.1162512277257,
+      "reason": "Best of three momentum signals; score 1.60; Too little closed-trade evidence to adapt",
+      "market_session": "Outside stock-hour windows",
+      "weekend_utc": false
+    },
     {
       "timestamp_utc": "2026-11-29T23:03:05Z",
       "product": "LTC-USD",
@@ -299,24 +319,9 @@
       "reason": "Trend reversal",
       "market_session": "Outside stock-hour windows",
       "weekend_utc": true
-    },
-    {
-      "timestamp_utc": "2026-11-21T21:56:19Z",
-      "product": "ADA-USD",
-      "side": "BUY",
-      "coin_quantity": 827.4967695679755,
-      "reference_price_aud": 0.21717997569720518,
-      "simulated_fill_aud": 0.21747223930752035,
-      "estimated_fee_aud": 1.0797454529861208,
-      "closed_profit_aud": null,
-      "cash_after_aud": 796.5642121829608,
-      "net_equity_after_aud": 975.0230086834893,
-      "reason": "Best of three momentum signals; score 2.85; Too little closed-trade evidence to adapt",
-      "market_session": "Outside stock-hour windows",
-      "weekend_utc": true
     }
   ],
-  "trade_count_total": 18,
+  "trade_count_total": 19,
   "limitations": [
     "Simulated prices/fills and estimated costs, not real Coinbase trade outcomes",
     "Public USD quotes converted to AUD at a reference FX rate, not actual AUD executable prices",
