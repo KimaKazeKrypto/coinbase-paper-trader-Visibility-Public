@@ -5,47 +5,47 @@
 Status: **ACTIVE**  
 Started: 13 Nov 2026 08:59 AM AEST  
 Ends: 13 Dec 2026 08:59 AM AEST  
-Last checked: 30 Nov 2026 05:56 PM AEST  
-Decision: **HOLD BTC: risk checks passed**
+Last checked: 30 Nov 2026 07:44 PM AEST  
+Decision: **SELL BTC: Trend reversal; compare all three next hour**
 
 ## Account (Australian dollars)
 
 | Metric | Value |
 |---|---:|
 | Starting funds | A$1,000.00 |
-| Simulated available cash | A$776.17 |
-| Single current position | 0.00193335 BTC |
-| **Estimated liquidation balance** | **A$947.69** |
-| **Profit/loss to date** | **A$-52.31 (-5.23%)** |
-| Estimated fees paid | A$20.34 |
-| Completed trades | 9 (0 winners) |
+| Simulated available cash | A$946.57 |
+| Single current position | None (all cash) |
+| **Estimated liquidation balance** | **A$946.57** |
+| **Profit/loss to date** | **A$-53.43 (-5.34%)** |
+| Estimated fees paid | A$21.37 |
+| Completed trades | 10 (0 winners) |
 | Target range, not a guarantee | A$1,050–A$1,100 |
-| Max observed drawdown | 5.23% |
-| Current account exposure | 18.10% |
+| Max observed drawdown | 5.34% |
+| Current account exposure | 0.00% |
 | Per-new-trade loss budget (estimated, not guaranteed) | 1.00% |
 | Closed-trade win rate | 0.0 |
-| Mean profit per closed trade | A$-5.27 |
-| Estimated fees + quoted spread + extra slippage | A$24.17 |
-| Passive BTC reference liquidation | A$842.45 |
+| Mean profit per closed trade | A$-5.34 |
+| Estimated fees + quoted spread + extra slippage | A$25.37 |
+| Passive BTC reference liquidation | A$836.95 |
 
 ## Market-session context (clock-time proxies only)
 
-Current approximation: **Outside stock-hour windows**, Brisbane time **30 Nov 2026 05:56 PM AEST**.  
-Tokyo: Mon 16:56 JST · London: Mon 07:56 GMT · New York: Mon 02:56 EST.
+Current approximation: **London hours**, Brisbane time **30 Nov 2026 07:44 PM AEST**.  
+Tokyo: Mon 18:44 JST · London: Mon 09:44 GMT · New York: Mon 04:44 EST.
 
 | Entry-window label | Closed trades | Net P/L | Win rate |
 |---|---:|---:|---:|
 | London hours | 2 | A$-11.27 | 0.0% |
-| Outside stock-hour windows | 6 | A$-30.41 | 0.0% |
+| Outside stock-hour windows | 7 | A$-36.40 | 0.0% |
 | Tokyo hours | 1 | A$-5.76 | 0.0% |
 
 **Important:** Time windows describe typical stock trading hours, not crypto exchange opening times. Public holidays are not checked. Small sample sizes do not establish that any window is profitable. Same-hour volume comparisons remove some predictable daily volume seasonality; the agent does **not** auto-buy just because a session is open.
 
 ## Public market prices used (USD source, AUD reference conversion)
 
-- BTC-USD: Coinbase US$59,579.21000, indicative A$89,344.25 per coin; bid–ask spread 0.000%
-- LTC-USD: Coinbase US$43.55900, indicative A$65.32 per coin; bid–ask spread 0.023%
-- ADA-USD: Coinbase US$0.14432, indicative A$0.22 per coin; bid–ask spread 0.021%
+- BTC-USD: Coinbase US$59,190.34000, indicative A$88,761.10 per coin; bid–ask spread 0.000%
+- LTC-USD: Coinbase US$43.36200, indicative A$65.03 per coin; bid–ask spread 0.032%
+- ADA-USD: Coinbase US$0.14356, indicative A$0.22 per coin; bid–ask spread 0.028%
 
 Reference AUD/USD: **0.666850** dated 2026-11-27. Prices are indicative **converted proxies**, not guaranteed Coinbase AUD execution prices.
 
@@ -53,6 +53,7 @@ Reference AUD/USD: **0.666850** dated 2026-11-27. Prices are indicative **conver
 
 | Brisbane time | Side | Pair | Units | Simulated price (A$) | Estimated fee | Closed profit/loss | Decision reason |
 |---|---|---|---:|---:|---:|---:|---|
+| 30 Nov 2026 07:44 PM AEST | SELL | BTC-USD | 0.00193335 | A$88,672.34 | A$1.03 | A$-6.00 | Trend reversal |
 | 30 Nov 2026 01:21 PM AEST | BUY | BTC-USD | 0.00193335 | A$90,697.41 | A$1.05 | — | Best of three momentum signals; score 1.60; Too little closed-trade evidence to adapt |
 | 30 Nov 2026 09:03 AM AEST | SELL | LTC-USD | 2.66415363 | A$64.75 | A$1.03 | A$-6.06 | Trend reversal |
 | 30 Nov 2026 03:05 AM AEST | BUY | LTC-USD | 2.66415363 | A$66.24 | A$1.06 | — | Best of three momentum signals; score 0.90; Too little closed-trade evidence to adapt |
