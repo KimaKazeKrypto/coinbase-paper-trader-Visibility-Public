@@ -2,10 +2,10 @@
 
 > PAPER TRADING ONLY. No Coinbase account connected. No real orders.
 
-Last market check: **30 Nov 2026 09:03 AM AEST**. If this time is not recent, the runner may be paused or failing — **do not present stale data as live**.
+Last market check: **30 Nov 2026 10:01 AM AEST**. If this time is not recent, the runner may be paused or failing — **do not present stale data as live**.
 
 **Status:** ACTIVE (from 13 Nov 2026 08:59 AM AEST to 13 Dec 2026 08:59 AM AEST)  
-**Last decision:** SELL LTC: Trend reversal; compare all three next hour
+**Last decision:** HOLD CASH: cooldown after last simulated trade
 
 | What to report | Current simulation |
 |---|---:|
@@ -24,13 +24,13 @@ Last market check: **30 Nov 2026 09:03 AM AEST**. If this time is not recent, th
 | Closed-trade win rate | 0.0% |
 | Net mean per completed trade | A$-5.27 |
 | Fees + bid–ask effects + extra slippage estimate | A$22.94 |
-| BTC passive reference liquidation | A$838.54 |
+| BTC passive reference liquidation | A$846.29 |
 | Desired monthly net profit (not guaranteed) | A$50 to A$100 |
 
 ## Regional market-clock context
 
-**Current stock-hours proxy:** Outside stock-hour windows. Tokyo Mon 08:03 JST, London Sun 23:03 GMT, New York Sun 18:03 EST.  
-**Weekend by UTC:** Yes. Stock markets have holidays and closures; the agent does not check those calendars. **Crypto is open 24/7**. This context does not trigger a purchase or promise better results.
+**Current stock-hours proxy:** Tokyo hours. Tokyo Mon 09:01 JST, London Mon 00:01 GMT, New York Sun 19:01 EST.  
+**Weekend by UTC:** No. Stock markets have holidays and closures; the agent does not check those calendars. **Crypto is open 24/7**. This context does not trigger a purchase or promise better results.
 
 | Entry window | Completed trades | Net profit/loss |
 |---|---:|---:|
@@ -40,13 +40,13 @@ Last market check: **30 Nov 2026 09:03 AM AEST**. If this time is not recent, th
 
 ## Latest recorded trade signals
 
-Signals were last recorded: **30 Nov 2026 09:03 AM AEST**.
+Signals were last recorded: **30 Nov 2026 10:01 AM AEST**.
 
 | Permitted coin | Entry status | Signal score | RSI(14) | 24-hour momentum | Same-hour relative volume |
 |---|---|---:|---:|---:|---:|
-| BTC-USD | No signal | -100.00 | 58.4 | -0.07% | 1.23× |
-| LTC-USD | No signal | -100.00 | 49.7 | -0.95% | 0.83× |
-| ADA-USD | No signal | -100.00 | 50.5 | -2.44% | 1.07× |
+| BTC-USD | Qualifies | 1.70 | 65.2 | +1.05% | 3.03× |
+| LTC-USD | No signal | -100.00 | 56.8 | -0.34% | 1.30× |
+| ADA-USD | No signal | -100.00 | 61.0 | -1.03% | 2.59× |
 
 ## Most recent transactions
 
