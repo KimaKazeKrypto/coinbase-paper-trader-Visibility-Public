@@ -5,8 +5,8 @@
 Status: **ACTIVE**  
 Started: 13 Nov 2026 08:59 AM AEST  
 Ends: 13 Dec 2026 08:59 AM AEST  
-Last checked: 30 Nov 2026 11:42 PM AEST  
-Decision: **HOLD CASH: cooldown after last simulated trade**
+Last checked: 01 Dec 2026 01:25 AM AEST  
+Decision: **HOLD CASH: limit on new entries per rolling 24 hours**
 
 ## Account (Australian dollars)
 
@@ -26,12 +26,12 @@ Decision: **HOLD CASH: cooldown after last simulated trade**
 | Closed-trade win rate | 0.0 |
 | Mean profit per closed trade | A$-5.34 |
 | Estimated fees + quoted spread + extra slippage | A$25.37 |
-| Passive BTC reference liquidation | A$837.82 |
+| Passive BTC reference liquidation | A$838.27 |
 
 ## Market-session context (clock-time proxies only)
 
-Current approximation: **London hours**, Brisbane time **30 Nov 2026 11:42 PM AEST**.  
-Tokyo: Mon 22:42 JST · London: Mon 13:42 GMT · New York: Mon 08:42 EST.
+Current approximation: **London–New York overlap**, Brisbane time **01 Dec 2026 01:25 AM AEST**.  
+Tokyo: Tue 00:25 JST · London: Mon 15:25 GMT · New York: Mon 10:25 EST.
 
 | Entry-window label | Closed trades | Net P/L | Win rate |
 |---|---:|---:|---:|
@@ -43,11 +43,11 @@ Tokyo: Mon 22:42 JST · London: Mon 13:42 GMT · New York: Mon 08:42 EST.
 
 ## Public market prices used (USD source, AUD reference conversion)
 
-- BTC-USD: Coinbase US$59,254.00000, indicative A$88,856.56 per coin; bid–ask spread 0.000%
-- LTC-USD: Coinbase US$42.96300, indicative A$64.43 per coin; bid–ask spread 0.033%
-- ADA-USD: Coinbase US$0.14279, indicative A$0.21 per coin; bid–ask spread 0.035%
+- BTC-USD: Coinbase US$58,770.62000, indicative A$88,900.92 per coin; bid–ask spread 0.000%
+- LTC-USD: Coinbase US$42.76800, indicative A$64.69 per coin; bid–ask spread 0.044%
+- ADA-USD: Coinbase US$0.14252, indicative A$0.22 per coin; bid–ask spread 0.056%
 
-Reference AUD/USD: **0.666850** dated 2026-11-27. Prices are indicative **converted proxies**, not guaranteed Coinbase AUD execution prices.
+Reference AUD/USD: **0.661080** dated 2026-11-30. Prices are indicative **converted proxies**, not guaranteed Coinbase AUD execution prices.
 
 ## Simulated trade ledger (last 40 events)
 

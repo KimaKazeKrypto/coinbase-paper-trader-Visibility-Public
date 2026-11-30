@@ -314,3 +314,4 @@ timestamp_utc,candle,net_equity_aud,cash_aud,held_product,decision
 2026-11-30T09:44:02Z,1796025600,946.5728455898915,946.5728455898915,,SELL BTC: Trend reversal; compare all three next hour
 2026-11-30T11:25:54Z,1796032800,946.5728455898915,946.5728455898915,,HOLD CASH: cooldown after last simulated trade
 2026-11-30T13:42:00Z,1796040000,946.5728455898915,946.5728455898915,,HOLD CASH: cooldown after last simulated trade
+2026-11-30T15:25:59Z,1796047200,946.5728455898915,946.5728455898915,,HOLD CASH: limit on new entries per rolling 24 hours
