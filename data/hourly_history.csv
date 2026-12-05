@@ -374,3 +374,4 @@ timestamp_utc,candle,net_equity_aud,cash_aud,held_product,decision
 2026-12-05T14:59:44Z,1796475600,943.9150964833669,943.9150964833669,,HOLD CASH: no qualifying signal with acceptable bid–ask spread
 2026-12-05T16:01:49Z,1796482800,943.9150964833669,943.9150964833669,,HOLD CASH: no qualifying signal with acceptable bid–ask spread
 2026-12-05T17:07:14Z,1796486400,943.9150964833669,943.9150964833669,,HOLD CASH: no qualifying signal with acceptable bid–ask spread
+2026-12-05T17:59:55Z,1796486400,943.9150964833669,943.9150964833669,,"HOLD CASH: no new aligned, closed hourly candle; no entry"
