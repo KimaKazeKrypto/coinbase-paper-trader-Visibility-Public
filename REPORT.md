@@ -5,7 +5,7 @@
 Status: **ACTIVE**  
 Started: 13 Nov 2026 08:59 AM AEST  
 Ends: 13 Dec 2026 08:59 AM AEST  
-Last checked: 05 Dec 2026 03:20 PM AEST  
+Last checked: 05 Dec 2026 05:34 PM AEST  
 Decision: **HOLD CASH: no qualifying signal with acceptable bid–ask spread**
 
 ## Account (Australian dollars)
@@ -26,12 +26,12 @@ Decision: **HOLD CASH: no qualifying signal with acceptable bid–ask spread**
 | Closed-trade win rate | 0.0 |
 | Mean profit per closed trade | A$-5.10 |
 | Estimated fees + quoted spread + extra slippage | A$27.79 |
-| Passive BTC reference liquidation | A$642.62 |
+| Passive BTC reference liquidation | A$647.23 |
 
 ## Market-session context (clock-time proxies only)
 
-Current approximation: **Outside stock-hour windows**, Brisbane time **05 Dec 2026 03:20 PM AEST**.  
-Tokyo: Sat 14:20 JST · London: Sat 05:20 GMT · New York: Sat 00:20 EST.
+Current approximation: **Outside stock-hour windows**, Brisbane time **05 Dec 2026 05:34 PM AEST**.  
+Tokyo: Sat 16:34 JST · London: Sat 07:34 GMT · New York: Sat 02:34 EST.
 
 | Entry-window label | Closed trades | Net P/L | Win rate |
 |---|---:|---:|---:|
@@ -43,9 +43,9 @@ Tokyo: Sat 14:20 JST · London: Sat 05:20 GMT · New York: Sat 00:20 EST.
 
 ## Public market prices used (USD source, AUD reference conversion)
 
-- BTC-USD: Coinbase US$44,765.04000, indicative A$68,152.12 per coin; bid–ask spread 0.000%
-- LTC-USD: Coinbase US$34.49800, indicative A$52.52 per coin; bid–ask spread 0.046%
-- ADA-USD: Coinbase US$0.12241, indicative A$0.19 per coin; bid–ask spread 0.016%
+- BTC-USD: Coinbase US$45,086.10000, indicative A$68,640.92 per coin; bid–ask spread 0.000%
+- LTC-USD: Coinbase US$34.16700, indicative A$52.02 per coin; bid–ask spread 0.044%
+- ADA-USD: Coinbase US$0.12316, indicative A$0.19 per coin; bid–ask spread 0.057%
 
 Reference AUD/USD: **0.656840** dated 2026-12-04. Prices are indicative **converted proxies**, not guaranteed Coinbase AUD execution prices.
 
