@@ -3637,6 +3637,14 @@
       "cash_aud": 774.2149563375383,
       "held_product": "ADA-USD",
       "decision": "HOLD ADA: risk checks passed"
+    },
+    {
+      "timestamp_utc": "2026-12-06T23:59:01Z",
+      "candle": 1796594400,
+      "net_equity_aud": 946.9591061368412,
+      "cash_aud": 774.2149563375383,
+      "held_product": "ADA-USD",
+      "decision": "HOLD ADA: risk checks passed; awaiting a new closed candle for trend signals"
     }
   ],
   "signal_log": [
@@ -27518,35 +27526,35 @@
       }
     }
   ],
-  "last_reason": "HOLD ADA: risk checks passed",
+  "last_reason": "HOLD ADA: risk checks passed; awaiting a new closed candle for trend signals",
   "last_market": {
-    "time_utc": "2026-12-06T23:01:51Z",
+    "time_utc": "2026-12-06T23:59:01Z",
     "aud_usd_reference": 0.65684,
     "fx_date": "2026-12-04",
     "prices": {
       "BTC-USD": {
-        "usd": 45753.17,
-        "aud_proxy": 69656.49168747336,
-        "bid_aud": 69656.49168747336,
-        "ask_aud": 69656.50691188114,
-        "spread_fraction": 2.185640669098323e-07,
-        "ticker_time_utc": "2026-12-06T23:01:51Z"
+        "usd": 46440.32,
+        "aud_proxy": 70702.63686742586,
+        "bid_aud": 70701.40369039644,
+        "ask_aud": 70701.4189148042,
+        "spread_fraction": 2.1533385942470137e-07,
+        "ticker_time_utc": "2026-12-06T23:59:01Z"
       },
       "LTC-USD": {
-        "usd": 34.161,
-        "aud_proxy": 52.00809938493393,
-        "bid_aud": 51.96699348395347,
-        "ask_aud": 52.00200962182571,
-        "spread_fraction": 0.0006735880277048553,
-        "ticker_time_utc": "2026-12-06T23:01:49Z"
+        "usd": 34.697,
+        "aud_proxy": 52.82412764143476,
+        "bid_aud": 52.82260520065769,
+        "ask_aud": 52.83630716765118,
+        "spread_fraction": 0.00025936225702800653,
+        "ticker_time_utc": "2026-12-06T23:58:58Z"
       },
       "ADA-USD": {
-        "usd": 0.12707,
-        "aud_proxy": 0.19345654954022287,
-        "bid_aud": 0.19334997868582912,
-        "ask_aud": 0.19345654954022287,
-        "spread_fraction": 0.0005510292439090545,
-        "ticker_time_utc": "2026-12-06T23:01:50Z"
+        "usd": 0.12885,
+        "aud_proxy": 0.19616649412337858,
+        "bid_aud": 0.1961512697156081,
+        "ask_aud": 0.19622739175446077,
+        "spread_fraction": 0.0003880029488223683,
+        "ticker_time_utc": "2026-12-06T23:58:40Z"
       }
     }
   },
