@@ -416,3 +416,4 @@ timestamp_utc,candle,net_equity_aud,cash_aud,held_product,decision
 2026-12-08T00:11:50Z,1796684400,947.2491213951321,947.2491213951321,,SELL ADA: Trend reversal; compare all three next hour
 2026-12-08T01:39:16Z,1796688000,947.2491213951321,947.2491213951321,,HOLD CASH: cooldown after last simulated trade
 2026-12-08T03:18:46Z,1796695200,947.2491213951321,947.2491213951321,,HOLD CASH: cooldown after last simulated trade
+2026-12-08T05:22:55Z,1796702400,947.2491213951321,947.2491213951321,,HOLD CASH: no qualifying signal with acceptable bid–ask spread
