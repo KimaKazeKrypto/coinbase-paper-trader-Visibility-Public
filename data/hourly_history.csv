@@ -434,3 +434,4 @@ timestamp_utc,candle,net_equity_aud,cash_aud,held_product,decision
 2026-12-09T08:11:59Z,1796799600,939.4906245441293,939.4906245441293,,HOLD CASH: no qualifying signal with acceptable bid–ask spread
 2026-12-09T10:10:12Z,1796806800,939.4906245441293,939.4906245441293,,HOLD CASH: no qualifying signal with acceptable bid–ask spread
 2026-12-09T11:55:54Z,1796810400,937.0713589491459,765.5108792581794,BTC-USD,BUY BTC: strongest qualifying signal (score 3.11)
+2026-12-09T14:02:11Z,1796821200,941.0094071259174,765.5108792581794,BTC-USD,HOLD BTC: risk checks passed
