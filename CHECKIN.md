@@ -2,7 +2,7 @@
 
 > PAPER TRADING ONLY. No Coinbase account connected. No real orders.
 
-Last market check: **10 Dec 2026 01:57 AM AEST**. If this time is not recent, the runner may be paused or failing — **do not present stale data as live**.
+Last market check: **10 Dec 2026 03:48 AM AEST**. If this time is not recent, the runner may be paused or failing — **do not present stale data as live**.
 
 **Status:** ACTIVE (from 13 Nov 2026 08:59 AM AEST to 13 Dec 2026 08:59 AM AEST)  
 **Last decision:** HOLD BTC: risk checks passed
@@ -10,26 +10,26 @@ Last market check: **10 Dec 2026 01:57 AM AEST**. If this time is not recent, th
 | What to report | Current simulation |
 |---|---:|
 | Starting balance | A$1,000.00 |
-| Current estimated liquidation value | **A$943.77** |
-| Net profit or loss, including estimated exit costs | **A$-56.23 (-5.62%)** |
+| Current estimated liquidation value | **A$944.40** |
+| Net profit or loss, including estimated exit costs | **A$-55.60 (-5.56%)** |
 | Simulated cash available | A$765.51 |
 | Current holding | 0.00234253 BTC |
 | Realised profit or loss on completed trades | A$-60.51 |
 | Estimated fees paid to date | A$28.61 |
 | Completed round-trip trades (winners) | 13 (1) |
-| Current drawdown from recorded peak | 5.62% |
+| Current drawdown from recorded peak | 5.56% |
 | Worst observed peak-to-trough drawdown | 6.29% |
-| Current portfolio exposure | 18.89% |
+| Current portfolio exposure | 18.94% |
 | Estimated risk limit per new trade, not guaranteed | 1.00% |
 | Closed-trade win rate | 7.7% |
 | Net mean per completed trade | A$-4.65 |
 | Fees + bid–ask effects + extra slippage estimate | A$34.02 |
-| BTC passive reference liquidation | A$722.59 |
+| BTC passive reference liquidation | A$725.13 |
 | Desired monthly net profit (not guaranteed) | A$50 to A$100 |
 
 ## Regional market-clock context
 
-**Current stock-hours proxy:** London–New York overlap. Tokyo Thu 00:57 JST, London Wed 15:57 GMT, New York Wed 10:57 EST.  
+**Current stock-hours proxy:** New York hours. Tokyo Thu 02:48 JST, London Wed 17:48 GMT, New York Wed 12:48 EST.  
 **Weekend by UTC:** No. Stock markets have holidays and closures; the agent does not check those calendars. **Crypto is open 24/7**. This context does not trigger a purchase or promise better results.
 
 | Entry window | Completed trades | Net profit/loss |
@@ -40,13 +40,13 @@ Last market check: **10 Dec 2026 01:57 AM AEST**. If this time is not recent, th
 
 ## Latest recorded trade signals
 
-Signals were last recorded: **10 Dec 2026 01:57 AM AEST**.
+Signals were last recorded: **10 Dec 2026 03:48 AM AEST**.
 
 | Permitted coin | Entry status | Signal score | RSI(14) | 24-hour momentum | Same-hour relative volume |
 |---|---|---:|---:|---:|---:|
-| BTC-USD | No signal | -100.00 | 80.1 | +8.37% | 1.45× |
-| LTC-USD | No signal | -100.00 | 74.7 | +4.01% | 0.52× |
-| ADA-USD | No signal | -100.00 | 70.0 | +3.32% | 1.61× |
+| BTC-USD | No signal | -100.00 | 91.5 | +9.60% | 0.99× |
+| LTC-USD | No signal | -100.00 | 82.8 | +3.53% | 1.24× |
+| ADA-USD | Qualifies | 2.75 | 67.1 | +2.07% | 1.44× |
 
 ## Most recent transactions
 
