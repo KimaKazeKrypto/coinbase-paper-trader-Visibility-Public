@@ -449,3 +449,4 @@ timestamp_utc,candle,net_equity_aud,cash_aud,held_product,decision
 2026-12-10T15:06:34Z,1796911200,932.4785074961385,932.4785074961385,,SELL ADA: Trend reversal; compare all three next hour
 2026-12-10T16:54:13Z,1796914800,932.4785074961385,932.4785074961385,,HOLD CASH: cooldown after last simulated trade
 2026-12-10T18:42:36Z,1796922000,932.4785074961385,932.4785074961385,,HOLD CASH: cooldown after last simulated trade
+2026-12-10T20:41:25Z,1796929200,929.9653132608398,759.797302404261,LTC-USD,BUY LTC: strongest qualifying signal (score 1.06)
