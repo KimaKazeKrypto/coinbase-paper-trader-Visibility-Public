@@ -5,37 +5,37 @@
 Status: **ACTIVE**  
 Started: 13 Nov 2026 08:59 AM AEST  
 Ends: 13 Dec 2026 08:59 AM AEST  
-Last checked: 10 Dec 2026 12:03 PM AEST  
-Decision: **HOLD BTC: risk checks passed**
+Last checked: 10 Dec 2026 01:58 PM AEST  
+Decision: **SELL BTC: Trailing stop; compare all three next hour**
 
 ## Account (Australian dollars)
 
 | Metric | Value |
 |---|---:|
 | Starting funds | A$1,000.00 |
-| Simulated available cash | A$765.51 |
-| Single current position | 0.00234253 BTC |
-| **Estimated liquidation balance** | **A$938.22** |
-| **Profit/loss to date** | **A$-61.78 (-6.18%)** |
-| Estimated fees paid | A$28.61 |
-| Completed trades | 13 (1 winners) |
+| Simulated available cash | A$938.00 |
+| Single current position | None (all cash) |
+| **Estimated liquidation balance** | **A$938.00** |
+| **Profit/loss to date** | **A$-62.00 (-6.20%)** |
+| Estimated fees paid | A$29.65 |
+| Completed trades | 14 (1 winners) |
 | Target range, not a guarantee | A$1,050–A$1,100 |
 | Max observed drawdown | 6.29% |
-| Current account exposure | 18.41% |
+| Current account exposure | 0.00% |
 | Per-new-trade loss budget (estimated, not guaranteed) | 1.00% |
-| Closed-trade win rate | 7.7 |
-| Mean profit per closed trade | A$-4.65 |
-| Estimated fees + quoted spread + extra slippage | A$34.02 |
-| Passive BTC reference liquidation | A$700.10 |
+| Closed-trade win rate | 7.1 |
+| Mean profit per closed trade | A$-4.43 |
+| Estimated fees + quoted spread + extra slippage | A$35.23 |
+| Passive BTC reference liquidation | A$699.20 |
 
 ## Market-session context (clock-time proxies only)
 
-Current approximation: **Tokyo hours**, Brisbane time **10 Dec 2026 12:03 PM AEST**.  
-Tokyo: Thu 11:03 JST · London: Thu 02:03 GMT · New York: Wed 21:03 EST.
+Current approximation: **Tokyo hours**, Brisbane time **10 Dec 2026 01:58 PM AEST**.  
+Tokyo: Thu 12:58 JST · London: Thu 03:58 GMT · New York: Wed 22:58 EST.
 
 | Entry-window label | Closed trades | Net P/L | Win rate |
 |---|---:|---:|---:|
-| London hours | 3 | A$-19.02 | 0.0% |
+| London hours | 4 | A$-20.52 | 0.0% |
 | Outside stock-hour windows | 8 | A$-33.07 | 12.5% |
 | Tokyo hours | 2 | A$-8.42 | 0.0% |
 
@@ -43,9 +43,9 @@ Tokyo: Thu 11:03 JST · London: Thu 02:03 GMT · New York: Wed 21:03 EST.
 
 ## Public market prices used (USD source, AUD reference conversion)
 
-- BTC-USD: Coinbase US$48,937.58000, indicative A$74,247.97 per coin; bid–ask spread 0.000%
-- LTC-USD: Coinbase US$35.38300, indicative A$53.68 per coin; bid–ask spread 0.048%
-- ADA-USD: Coinbase US$0.12822, indicative A$0.19 per coin; bid–ask spread 0.023%
+- BTC-USD: Coinbase US$48,874.26000, indicative A$74,151.90 per coin; bid–ask spread 0.000%
+- LTC-USD: Coinbase US$35.50800, indicative A$53.87 per coin; bid–ask spread 0.028%
+- ADA-USD: Coinbase US$0.12965, indicative A$0.20 per coin; bid–ask spread 0.023%
 
 Reference AUD/USD: **0.659110** dated 2026-12-09. Prices are indicative **converted proxies**, not guaranteed Coinbase AUD execution prices.
 
@@ -53,6 +53,7 @@ Reference AUD/USD: **0.659110** dated 2026-12-09. Prices are indicative **conver
 
 | Brisbane time | Side | Pair | Units | Simulated price (A$) | Estimated fee | Closed profit/loss | Decision reason |
 |---|---|---|---:|---:|---:|---:|---|
+| 10 Dec 2026 01:58 PM AEST | SELL | BTC-USD | 0.00234253 | A$74,077.75 | A$1.04 | A$-1.49 | Trailing stop |
 | 09 Dec 2026 09:55 PM AEST | BUY | BTC-USD | 0.00234253 | A$73,827.12 | A$1.04 | — | Best of three momentum signals; score 3.11; Too little closed-trade evidence to adapt |
 | 09 Dec 2026 02:26 AM AEST | SELL | BTC-USD | 0.00239741 | A$70,355.06 | A$1.01 | A$-7.76 | Trend reversal |
 | 08 Dec 2026 10:24 PM AEST | BUY | BTC-USD | 0.00239741 | A$72,732.73 | A$1.05 | — | Best of three momentum signals; score 1.73; Too little closed-trade evidence to adapt |
