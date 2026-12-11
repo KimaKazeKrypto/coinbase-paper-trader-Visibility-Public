@@ -2,56 +2,58 @@
 
 > PAPER TRADING ONLY. No Coinbase account connected. No real orders.
 
-Last market check: **12 Dec 2026 12:59 AM AEST**. If this time is not recent, the runner may be paused or failing — **do not present stale data as live**.
+Last market check: **12 Dec 2026 02:50 AM AEST**. If this time is not recent, the runner may be paused or failing — **do not present stale data as live**.
 
 **Status:** ACTIVE (from 13 Nov 2026 08:59 AM AEST to 13 Dec 2026 08:59 AM AEST)  
-**Last decision:** HOLD LTC: risk checks passed
+**Last decision:** SELL LTC: Take profit; compare all three next hour
 
 | What to report | Current simulation |
 |---|---:|
 | Starting balance | A$1,000.00 |
-| Current estimated liquidation value | **A$932.64** |
-| Net profit or loss, including estimated exit costs | **A$-67.36 (-6.74%)** |
-| Simulated cash available | A$759.80 |
-| Current holding | 3.10753484 LTC |
-| Realised profit or loss on completed trades | A$-67.52 |
-| Estimated fees paid to date | A$32.48 |
-| Completed round-trip trades (winners) | 15 (1) |
-| Current drawdown from recorded peak | 6.74% |
+| Current estimated liquidation value | **A$941.38** |
+| Net profit or loss, including estimated exit costs | **A$-58.62 (-5.86%)** |
+| Simulated cash available | A$941.38 |
+| Current holding | None (all cash) |
+| Realised profit or loss on completed trades | A$-58.62 |
+| Estimated fees paid to date | A$33.58 |
+| Completed round-trip trades (winners) | 16 (2) |
+| Current drawdown from recorded peak | 5.86% |
 | Worst observed peak-to-trough drawdown | 7.12% |
-| Current portfolio exposure | 18.53% |
+| Current portfolio exposure | 0.00% |
 | Estimated risk limit per new trade, not guaranteed | 1.00% |
-| Closed-trade win rate | 6.7% |
-| Net mean per completed trade | A$-4.50 |
-| Fees + bid–ask effects + extra slippage estimate | A$38.66 |
-| BTC passive reference liquidation | A$653.99 |
+| Closed-trade win rate | 12.5% |
+| Net mean per completed trade | A$-3.66 |
+| Fees + bid–ask effects + extra slippage estimate | A$40.10 |
+| BTC passive reference liquidation | A$670.94 |
 | Desired monthly net profit (not guaranteed) | A$50 to A$100 |
 
 ## Regional market-clock context
 
-**Current stock-hours proxy:** London–New York overlap. Tokyo Fri 23:59 JST, London Fri 14:59 GMT, New York Fri 09:59 EST.  
+**Current stock-hours proxy:** New York hours. Tokyo Sat 01:50 JST, London Fri 16:50 GMT, New York Fri 11:50 EST.  
 **Weekend by UTC:** No. Stock markets have holidays and closures; the agent does not check those calendars. **Crypto is open 24/7**. This context does not trigger a purchase or promise better results.
 
 | Entry window | Completed trades | Net profit/loss |
 |---|---:|---:|
 | London hours | 5 | A$-26.04 |
+| New York hours | 1 | A$8.90 |
 | Outside stock-hour windows | 8 | A$-33.07 |
 | Tokyo hours | 2 | A$-8.42 |
 
 ## Latest recorded trade signals
 
-Signals were last recorded: **12 Dec 2026 12:59 AM AEST**.
+Signals were last recorded: **12 Dec 2026 02:50 AM AEST**.
 
 | Permitted coin | Entry status | Signal score | RSI(14) | 24-hour momentum | Same-hour relative volume |
 |---|---|---:|---:|---:|---:|
-| BTC-USD | No signal | -100.00 | 44.7 | -3.25% | 0.27× |
-| LTC-USD | Qualifies | 4.18 | 67.1 | +4.40% | 0.74× |
-| ADA-USD | No signal | -100.00 | 50.8 | -3.69% | 0.39× |
+| BTC-USD | No signal | -100.00 | 43.9 | -1.11% | 0.52× |
+| LTC-USD | No signal | -100.00 | 67.2 | +7.50% | 1.37× |
+| ADA-USD | No signal | -100.00 | 47.2 | -2.40% | 1.18× |
 
 ## Most recent transactions
 
 | Brisbane time | Action | Closed net P/L | Estimated fee | Explanation |
 |---|---|---:|---:|---|
+| 12 Dec 2026 02:50 AM AEST | SELL LTC-USD | A$8.90 | A$1.10 | Take profit |
 | 11 Dec 2026 06:41 AM AEST | BUY LTC-USD | Position opened | A$1.03 | Best of three momentum signals; score 1.06; Too little closed-trade evidence to adapt |
 | 11 Dec 2026 01:06 AM AEST | SELL ADA-USD | A$-5.52 | A$0.89 | Trend reversal |
 | 10 Dec 2026 06:24 PM AEST | BUY ADA-USD | Position opened | A$0.91 | Best of three momentum signals; score 1.91; Risk reduced: 6 recent ADA-USD outcomes, 17% profitable |
@@ -61,7 +63,6 @@ Signals were last recorded: **12 Dec 2026 12:59 AM AEST**.
 | 08 Dec 2026 10:24 PM AEST | BUY BTC-USD | Position opened | A$1.05 | Best of three momentum signals; score 1.73; Too little closed-trade evidence to adapt |
 | 08 Dec 2026 10:11 AM AEST | SELL ADA-USD | A$3.33 | A$1.04 | Trend reversal |
 | 06 Dec 2026 09:07 PM AEST | BUY ADA-USD | Position opened | A$1.01 | Best of three momentum signals; score 1.59; Too little closed-trade evidence to adapt |
-| 02 Dec 2026 10:55 AM AEST | SELL ADA-USD | A$-2.66 | A$1.04 | Trend reversal |
 
 ## How to interpret
 
