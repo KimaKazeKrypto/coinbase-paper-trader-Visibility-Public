@@ -9,7 +9,7 @@
     "ADA-USD"
   ],
   "currency": "AUD",
-  "last_checked_utc": "2026-12-12T08:55:45Z",
+  "last_checked_utc": "2026-12-12T10:36:01Z",
   "started_at_utc": "2026-11-12T22:59:46Z",
   "ends_at_utc": "2026-12-12T22:59:46Z",
   "status": "ACTIVE",
@@ -39,7 +39,7 @@
   "realised_profit_loss_aud": -62.52,
   "peak_equity_aud": 1000.0,
   "drawdown_from_peak_pct": 6.25,
-  "last_decision": "SELL LTC: Trend reversal; compare all three next hour",
+  "last_decision": "HOLD CASH: cooldown after last simulated trade",
   "market_session_context": {
     "label": "Outside stock-hour windows",
     "stock_hour_windows": {
@@ -53,11 +53,11 @@
       "new_york": false
     },
     "weekend_utc": true,
-    "utc_hour": 8,
+    "utc_hour": 10,
     "local_clocks": {
-      "tokyo": "Sat 17:55 JST",
-      "london": "Sat 08:55 GMT",
-      "new_york": "Sat 03:55 EST"
+      "tokyo": "Sat 19:36 JST",
+      "london": "Sat 10:36 GMT",
+      "new_york": "Sat 05:36 EST"
     },
     "qualification": "Clock windows only: public holidays and exchange closures not verified; crypto trades 24/7."
   },
@@ -99,44 +99,44 @@
     "current_exposure_pct": 0.0,
     "estimated_round_trip_cost_pct_before_spread": 1.4,
     "risk_budget_per_new_trade_pct": 1.0,
-    "btc_hold_baseline_liquidation_aud": 685.65,
-    "btc_hold_baseline_net_pnl_aud": -314.35,
+    "btc_hold_baseline_liquidation_aud": 687.59,
+    "btc_hold_baseline_net_pnl_aud": -312.41,
     "sample_warning": "A small 30-day paper sample cannot establish persistent profitability, Sharpe or market-timing skill."
   },
-  "signals_checked_at_utc": "2026-12-12T08:55:45Z",
+  "signals_checked_at_utc": "2026-12-12T10:36:01Z",
   "signals": {
     "BTC-USD": {
-      "rsi14": 63.07320347871709,
-      "change_24h": 0.026049676448932413,
-      "relative_volume": 0.11339665033218081,
-      "relative_volume_24h": 0.21657909609343312,
+      "rsi14": 78.04215534410233,
+      "change_24h": 0.017056129951791732,
+      "relative_volume": 0.31154013937501124,
+      "relative_volume_24h": 0.479860435860726,
       "same_hour_volume_samples": 8,
-      "hourly_volatility": 0.006871854251163618,
-      "last_hour_return": -0.001971095920079713,
+      "hourly_volatility": 0.006690294578547609,
+      "last_hour_return": 0.0016916882851374382,
       "entry_shock_filter_triggered": false,
       "eligible": false,
       "score": -100
     },
     "LTC-USD": {
-      "rsi14": 29.461883408071742,
-      "change_24h": 0.059876270437472456,
-      "relative_volume": 0.7732788549438087,
-      "relative_volume_24h": 0.6063659544597215,
+      "rsi14": 38.69578591202704,
+      "change_24h": 0.05876053708229234,
+      "relative_volume": 1.740360858073996,
+      "relative_volume_24h": 0.8653838632974852,
       "same_hour_volume_samples": 8,
-      "hourly_volatility": 0.014641979129986918,
-      "last_hour_return": -0.0041519618019515425,
+      "hourly_volatility": 0.014641630512200658,
+      "last_hour_return": 0.001558482038494402,
       "entry_shock_filter_triggered": false,
       "eligible": false,
       "score": -100
     },
     "ADA-USD": {
-      "rsi14": 47.1395881006865,
-      "change_24h": 0.015278900565885323,
-      "relative_volume": 0.6042455605218782,
-      "relative_volume_24h": 0.48044546941272553,
+      "rsi14": 54.93333333333345,
+      "change_24h": -0.0015172083366604694,
+      "relative_volume": 0.3766041512689119,
+      "relative_volume_24h": 0.4052583296391126,
       "same_hour_volume_samples": 8,
-      "hourly_volatility": 0.006457789314530527,
-      "last_hour_return": 0.0,
+      "hourly_volatility": 0.006218889642106097,
+      "last_hour_return": -0.002552648372686539,
       "entry_shock_filter_triggered": false,
       "eligible": false,
       "score": -100
@@ -144,28 +144,28 @@
   },
   "latest_prices": {
     "BTC-USD": {
-      "usd": 47507.67,
-      "aud_proxy": 72715.07943796492,
-      "bid_aud": 72715.07943796492,
-      "ask_aud": 72715.09474393119,
-      "spread_fraction": 2.1049230470733976e-07,
-      "ticker_time_utc": "2026-12-12T08:55:44Z"
+      "usd": 47641.99,
+      "aud_proxy": 72920.66917684513,
+      "bid_aud": 72920.66917684513,
+      "ask_aud": 72920.6844828114,
+      "spread_fraction": 2.09898850836059e-07,
+      "ticker_time_utc": "2026-12-12T10:36:00Z"
     },
     "LTC-USD": {
-      "usd": 38.411,
-      "aud_proxy": 58.79174702298956,
-      "bid_aud": 58.77797165335048,
-      "ask_aud": 58.81776716564116,
-      "spread_fraction": 0.0006768189509305284,
-      "ticker_time_utc": "2026-12-12T08:55:44Z"
+      "usd": 38.823,
+      "aud_proxy": 59.422352833134354,
+      "bid_aud": 59.39480209385618,
+      "ask_aud": 59.43459760614688,
+      "spread_fraction": 0.0006697923643671326,
+      "ticker_time_utc": "2026-12-12T10:35:58Z"
     },
     "ADA-USD": {
-      "usd": 0.1254,
-      "aud_proxy": 0.1919368169712554,
-      "bid_aud": 0.1918755931061928,
-      "ask_aud": 0.1919368169712554,
-      "spread_fraction": 0.00031903014834911667,
-      "ticker_time_utc": "2026-12-12T08:55:39Z"
+      "usd": 0.12528,
+      "aud_proxy": 0.19175314537606758,
+      "bid_aud": 0.1917225334435363,
+      "ask_aud": 0.19178375730859887,
+      "spread_fraction": 0.00031928480204329894,
+      "ticker_time_utc": "2026-12-12T10:35:27Z"
     }
   },
   "aud_usd_reference": 0.65334,
