@@ -5,48 +5,48 @@
 Status: **ACTIVE**  
 Started: 13 Nov 2026 08:59 AM AEST  
 Ends: 13 Dec 2026 08:59 AM AEST  
-Last checked: 12 Dec 2026 04:43 PM AEST  
-Decision: **HOLD LTC: risk checks passed**
+Last checked: 12 Dec 2026 06:55 PM AEST  
+Decision: **SELL LTC: Trend reversal; compare all three next hour**
 
 ## Account (Australian dollars)
 
 | Metric | Value |
 |---|---:|
 | Starting funds | A$1,000.00 |
-| Simulated available cash | A$767.05 |
-| Single current position | 2.91993838 LTC |
-| **Estimated liquidation balance** | **A$937.38** |
-| **Profit/loss to date** | **A$-62.62 (-6.26%)** |
-| Estimated fees paid | A$34.62 |
-| Completed trades | 16 (2 winners) |
+| Simulated available cash | A$937.48 |
+| Single current position | None (all cash) |
+| **Estimated liquidation balance** | **A$937.48** |
+| **Profit/loss to date** | **A$-62.52 (-6.25%)** |
+| Estimated fees paid | A$35.65 |
+| Completed trades | 17 (2 winners) |
 | Target range, not a guarantee | A$1,050–A$1,100 |
 | Max observed drawdown | 7.12% |
-| Current account exposure | 18.17% |
+| Current account exposure | 0.00% |
 | Per-new-trade loss budget (estimated, not guaranteed) | 1.00% |
-| Closed-trade win rate | 12.5 |
-| Mean profit per closed trade | A$-3.66 |
-| Estimated fees + quoted spread + extra slippage | A$41.31 |
-| Passive BTC reference liquidation | A$685.67 |
+| Closed-trade win rate | 11.8 |
+| Mean profit per closed trade | A$-3.68 |
+| Estimated fees + quoted spread + extra slippage | A$42.56 |
+| Passive BTC reference liquidation | A$685.65 |
 
 ## Market-session context (clock-time proxies only)
 
-Current approximation: **Outside stock-hour windows**, Brisbane time **12 Dec 2026 04:43 PM AEST**.  
-Tokyo: Sat 15:43 JST · London: Sat 06:43 GMT · New York: Sat 01:43 EST.
+Current approximation: **Outside stock-hour windows**, Brisbane time **12 Dec 2026 06:55 PM AEST**.  
+Tokyo: Sat 17:55 JST · London: Sat 08:55 GMT · New York: Sat 03:55 EST.
 
 | Entry-window label | Closed trades | Net P/L | Win rate |
 |---|---:|---:|---:|
 | London hours | 5 | A$-26.04 | 0.0% |
 | New York hours | 1 | A$8.90 | 100.0% |
-| Outside stock-hour windows | 8 | A$-33.07 | 12.5% |
+| Outside stock-hour windows | 9 | A$-36.97 | 11.1% |
 | Tokyo hours | 2 | A$-8.42 | 0.0% |
 
 **Important:** Time windows describe typical stock trading hours, not crypto exchange opening times. Public holidays are not checked. Small sample sizes do not establish that any window is profitable. Same-hour volume comparisons remove some predictable daily volume seasonality; the agent does **not** auto-buy just because a session is open.
 
 ## Public market prices used (USD source, AUD reference conversion)
 
-- BTC-USD: Coinbase US$47,508.89000, indicative A$72,716.95 per coin; bid–ask spread 0.000%
-- LTC-USD: Coinbase US$38.40500, indicative A$58.78 per coin; bid–ask spread 0.065%
-- ADA-USD: Coinbase US$0.12565, indicative A$0.19 per coin; bid–ask spread 0.032%
+- BTC-USD: Coinbase US$47,507.67000, indicative A$72,715.08 per coin; bid–ask spread 0.000%
+- LTC-USD: Coinbase US$38.41100, indicative A$58.79 per coin; bid–ask spread 0.068%
+- ADA-USD: Coinbase US$0.12540, indicative A$0.19 per coin; bid–ask spread 0.032%
 
 Reference AUD/USD: **0.653340** dated 2026-12-11. Prices are indicative **converted proxies**, not guaranteed Coinbase AUD execution prices.
 
@@ -54,6 +54,7 @@ Reference AUD/USD: **0.653340** dated 2026-12-11. Prices are indicative **conver
 
 | Brisbane time | Side | Pair | Units | Simulated price (A$) | Estimated fee | Closed profit/loss | Decision reason |
 |---|---|---|---:|---:|---:|---:|---|
+| 12 Dec 2026 06:55 PM AEST | SELL | LTC-USD | 2.91993838 | A$58.72 | A$1.03 | A$-3.90 | Trend reversal |
 | 12 Dec 2026 08:25 AM AEST | BUY | LTC-USD | 2.91993838 | A$59.35 | A$1.04 | — | Best of three momentum signals; score 10.12; Too little closed-trade evidence to adapt |
 | 12 Dec 2026 02:50 AM AEST | SELL | LTC-USD | 3.10753484 | A$58.78 | A$1.10 | A$8.90 | Take profit |
 | 11 Dec 2026 06:41 AM AEST | BUY | LTC-USD | 3.10753484 | A$55.24 | A$1.03 | — | Best of three momentum signals; score 1.06; Too little closed-trade evidence to adapt |
