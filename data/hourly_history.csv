@@ -470,3 +470,4 @@ timestamp_utc,candle,net_equity_aud,cash_aud,held_product,decision
 2026-12-12T08:55:45Z,1797058800,937.4760261005771,937.4760261005771,,SELL LTC: Trend reversal; compare all three next hour
 2026-12-12T10:36:01Z,1797066000,937.4760261005771,937.4760261005771,,HOLD CASH: cooldown after last simulated trade
 2026-12-12T12:22:37Z,1797073200,937.4760261005771,937.4760261005771,,HOLD CASH: cooldown after last simulated trade
+2026-12-12T14:38:28Z,1797080400,937.4760261005771,937.4760261005771,,HOLD CASH: no qualifying signal with acceptable bid–ask spread
