@@ -472,3 +472,4 @@ timestamp_utc,candle,net_equity_aud,cash_aud,held_product,decision
 2026-12-12T12:22:37Z,1797073200,937.4760261005771,937.4760261005771,,HOLD CASH: cooldown after last simulated trade
 2026-12-12T14:38:28Z,1797080400,937.4760261005771,937.4760261005771,,HOLD CASH: no qualifying signal with acceptable bid–ask spread
 2026-12-12T16:25:45Z,1797087600,934.962161068428,763.8693546004702,LTC-USD,BUY LTC: strongest qualifying signal (score 4.21)
+2026-12-12T18:15:11Z,1797094800,937.4343106381978,763.8693546004702,LTC-USD,HOLD LTC: risk checks passed
