@@ -8,23 +8,16 @@
   "strategy_sha256": "7fff05d1229ac05d323c338a4c6b88c217494abb40b10439854f850074fefacc",
   "started_at": "2026-11-12T22:59:46Z",
   "ends_at": "2026-12-12T22:59:46Z",
-  "status": "ACTIVE",
+  "status": "FINISHED",
   "starting_balance_aud": 1000.0,
-  "cash_aud": 763.8693546004702,
-  "position": {
-    "product": "LTC-USD",
-    "quantity": 2.868659879708957,
-    "entry_cost_aud": 173.6066715001069,
-    "entry_fill_aud": 60.15744329139498,
-    "highest_reference_aud": 60.97284721584473,
-    "entry_market_session": "Outside stock-hour windows"
-  },
+  "cash_aud": 936.7018218767845,
+  "position": null,
   "peak_equity_aud": 1000.0,
   "day_utc": "2026-12-12",
   "day_start_equity_aud": 937.2674405747465,
   "last_candle": 1797105600,
-  "last_trade_at": "2026-12-12T16:25:45Z",
-  "fees_aud": 36.68178906290588,
+  "last_trade_at": "2026-12-12T23:17:25Z",
+  "fees_aud": 37.72504339254158,
   "closed_results": [
     {
       "product": "BTC-USD",
@@ -109,6 +102,11 @@
     {
       "product": "LTC-USD",
       "profit_aud": -3.901479046523889,
+      "entry_market_session": "Outside stock-hour windows"
+    },
+    {
+      "product": "LTC-USD",
+      "profit_aud": -0.7742042237925659,
       "entry_market_session": "Outside stock-hour windows"
     }
   ],
@@ -635,6 +633,21 @@
       "cash_after_aud": 763.8693546004702,
       "net_equity_after_aud": 934.962161068428,
       "reason": "Best of three momentum signals; score 4.21; Too little closed-trade evidence to adapt",
+      "market_session": "Outside stock-hour windows",
+      "weekend_utc": true
+    },
+    {
+      "timestamp_utc": "2026-12-12T23:17:25Z",
+      "product": "LTC-USD",
+      "side": "SELL",
+      "coin_quantity": 2.868659879708957,
+      "reference_price_aud": 60.71570698258181,
+      "simulated_fill_aud": 60.61217742676095,
+      "estimated_fee_aud": 1.0432543296357002,
+      "closed_profit_aud": -0.7742042237925659,
+      "cash_after_aud": 936.7018218767845,
+      "net_equity_after_aud": 936.7018218767845,
+      "reason": "30-day simulation ended; closing paper position",
       "market_session": "Outside stock-hour windows",
       "weekend_utc": true
     }
@@ -4447,6 +4460,14 @@
       "cash_aud": 763.8693546004702,
       "held_product": "LTC-USD",
       "decision": "HOLD LTC: risk checks passed"
+    },
+    {
+      "timestamp_utc": "2026-12-12T23:17:25Z",
+      "candle": 1797112800,
+      "net_equity_aud": 936.7018218767845,
+      "cash_aud": 936.7018218767845,
+      "held_product": "",
+      "decision": "FINISHED: final paper portfolio recorded"
     }
   ],
   "signal_log": [
@@ -32990,35 +33011,35 @@
       }
     }
   ],
-  "last_reason": "HOLD LTC: risk checks passed",
+  "last_reason": "FINISHED: final paper portfolio recorded",
   "last_market": {
-    "time_utc": "2026-12-12T21:27:17Z",
+    "time_utc": "2026-12-12T23:17:25Z",
     "aud_usd_reference": 0.65334,
     "fx_date": "2026-12-11",
     "prices": {
       "BTC-USD": {
-        "usd": 47875.29,
-        "aud_proxy": 73277.75736982275,
-        "bid_aud": 73278.82878746135,
-        "ask_aud": 73278.84409342762,
-        "spread_fraction": 2.0887294357093297e-07,
-        "ticker_time_utc": "2026-12-12T21:27:16Z"
+        "usd": 47457.26,
+        "aud_proxy": 72637.92206201977,
+        "bid_aud": 72637.9067560535,
+        "ask_aud": 72637.92206201977,
+        "spread_fraction": 2.107159379959348e-07,
+        "ticker_time_utc": "2026-12-12T23:17:24Z"
       },
       "LTC-USD": {
-        "usd": 39.843,
-        "aud_proxy": 60.98356139223069,
-        "bid_aud": 60.96825542596503,
-        "ask_aud": 60.98356139223069,
-        "spread_fraction": 0.00025101661730019367,
-        "ticker_time_utc": "2026-12-12T21:27:16Z"
+        "usd": 39.668,
+        "aud_proxy": 60.71570698258181,
+        "bid_aud": 60.67285027703799,
+        "ask_aud": 60.71417638595525,
+        "spread_fraction": 0.0006808982813623268,
+        "ticker_time_utc": "2026-12-12T23:17:21Z"
       },
       "ADA-USD": {
-        "usd": 0.12437,
-        "aud_proxy": 0.1903603024458934,
-        "bid_aud": 0.1903603024458934,
-        "ask_aud": 0.19042152631095602,
-        "spread_fraction": 0.00032156925797903566,
-        "ticker_time_utc": "2026-12-12T21:27:11Z"
+        "usd": 0.12319,
+        "aud_proxy": 0.18855419842654664,
+        "bid_aud": 0.188538892460281,
+        "ask_aud": 0.18858481035907795,
+        "spread_fraction": 0.00024351637647633626,
+        "ticker_time_utc": "2026-12-12T23:17:12Z"
       }
     }
   },
